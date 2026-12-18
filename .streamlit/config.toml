@@ -1,0 +1,8 @@
+[theme]
+base = "light"
+backgroundColor = "#f3f6f5"
+primaryColor = "#086a55"
+[client]
+toolbarMode = "minimal"
+[browser]
+gatherUsageStats = false
